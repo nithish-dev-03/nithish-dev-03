@@ -1,4 +1,4 @@
- <div align="center">
+<div align="center">
 
 <img src="https://raw.githubusercontent.com/nithish-dev-03/nithish-dev-03/main/assets/hero.svg" width="100%" alt="Nirmal Sing Nithish - Software Developer" />
 
@@ -27,18 +27,18 @@ Building intelligent applications, scalable backend systems, and modern digital 
 
 ## 👋 About Me
 
-I'm **Nirmal Sing Nithish**, a software developer passionate about building practical software across frontend engineering, backend development, mobile applications, and applied artificial intelligence.
+I'm **Nirmal Sing Nithish**, a software developer focused on building practical products across frontend engineering, backend development, mobile applications, browser tools, and applied artificial intelligence.
 
-My development journey spans multiple technologies and engineering domains:
+My work spans:
 
-- **Frontend Engineering:** Developing modern, maintainable applications using React, TypeScript, and JavaScript.
-- **Backend Engineering:** Designing REST APIs, authentication systems, database architectures, and backend services using Python and Node.js.
-- **Applied AI:** Building LLM-powered applications, RAG pipelines, semantic memory systems, and AI agent workflows.
-- **Data & Intelligence:** Exploring embeddings, vector databases, semantic retrieval, and time-series forecasting.
-- **Mobile Development:** Building cross-platform applications using Flutter and Dart.
-- **Browser Engineering:** Developing Chrome extensions, browser automation workflows, and developer productivity tools.
+- **Frontend Engineering:** Building responsive, maintainable applications with React, TypeScript, JavaScript, and modern UI systems.
+- **Backend Engineering:** Designing REST APIs, authentication flows, database architectures, background jobs, and scalable services with Python and Node.js.
+- **Applied AI:** Creating LLM applications, RAG pipelines, semantic memory systems, multi-agent workflows, and document intelligence tools.
+- **Data & Intelligence:** Working with embeddings, vector databases, semantic retrieval, financial analytics, and time-series forecasting.
+- **Mobile Development:** Developing cross-platform applications using Flutter and Dart.
+- **Browser Engineering:** Building Chrome extensions, automation workflows, MCP integrations, and developer productivity tools.
 
-I enjoy understanding the engineering behind systems, exploring new technologies, and turning ideas into functional software.
+I enjoy understanding how systems work beneath the surface and transforming ideas into reliable, functional software.
 
 ## 🛠️ Technology Ecosystem
 
@@ -61,7 +61,7 @@ I enjoy understanding the engineering behind systems, exploring new technologies
 <img src="https://img.shields.io/badge/pgvector-336791?style=flat-square" />
 <img src="https://img.shields.io/badge/RAG-7C3AED?style=flat-square" />
 <img src="https://img.shields.io/badge/LLM_Agents-0F766E?style=flat-square" />
-<img src="https://img.shields.io/badge/TimesFM-2563EB?style=flat-square" />
+<img src="https://img.shields.io/badge/SSE_Streaming-2563EB?style=flat-square" />
 
 ### Mobile Development
 
@@ -80,25 +80,47 @@ I enjoy understanding the engineering behind systems, exploring new technologies
 
 ## 🚀 Featured Engineering Projects
 
-Projects selected to demonstrate my work across AI systems, full-stack engineering, data processing, and application development.
+Projects selected to demonstrate my work across personal AI systems, full-stack engineering, browser intelligence, and data applications.
 
-### 01. BharatQuant AI — Indian Market Research & Forecasting
+### 01. Kairo — Personal AI Workspace
+
+<a href="https://github.com/nithish-dev-03/kairo-personal-ai-workspace">
+<img src="https://img.shields.io/badge/EXPLORE_REPOSITORY-181717?style=for-the-badge&logo=github&logoColor=white" />
+</a>
+
+A full-stack personal AI workspace combining streaming conversations, multi-format document indexing, retrieval-augmented generation, semantic memory, tasks, workflows, and encrypted provider credentials.
+
+**Engineering Highlights**
+- Streaming RAG chat with Server-Sent Events.
+- PDF, DOCX, Markdown, CSV, and text document ingestion.
+- PostgreSQL `pgvector` knowledge collections and vector search.
+- Gemini model selection across workspace sections.
+- Conversation history and in-place response regeneration.
+- RAG source citations and knowledge document inspection.
+- Argon2id authentication with JWT and rotating refresh tokens.
+- User-scoped data isolation and encrypted API credentials.
+- Dockerized FastAPI and React deployment.
+
+**Tech Stack:** Python, FastAPI, React 19, TypeScript, PostgreSQL, pgvector, Google Gemini, SQLAlchemy, Alembic, Docker, Vite, Zustand.
+
+---
+
+### 02. BharatQuant AI — Indian Market Research & Forecasting
 
 <a href="https://github.com/nithish-dev-03/BharatQuant-AI">
 <img src="https://img.shields.io/badge/EXPLORE_REPOSITORY-181717?style=for-the-badge&logo=github&logoColor=white" />
 </a>
 
-An Indian stock-market research and analytics platform covering NSE and BSE indices, including Nifty 50, Sensex, and listed equities.
+An Indian stock-market research and analytics platform covering NSE and BSE indices, listed equities, technical indicators, and experimental forecasting workflows.
 
 **Engineering Highlights**
 - TimesFM 2.5 time-series forecasting.
 - Historical market data analysis.
-- Technical indicators and market analytics.
-- Experimental AI forecasting workflows.
+- Market indicators and analytics.
 - Asynchronous background processing.
-- API-driven architecture.
 - Redis-backed job processing.
-- Market research and backtesting.
+- API-driven architecture.
+- Experimental backtesting workflows.
 
 **Tech Stack:** Python, TimesFM 2.5, PyTorch, FastAPI, PostgreSQL, Redis, React, TypeScript.
 
@@ -106,20 +128,19 @@ An Indian stock-market research and analytics platform covering NSE and BSE indi
 
 ---
 
-### 02. Flowza — AI Browser Companion
+### 03. Flowza — AI Browser Companion
 
 <a href="https://github.com/nithish-dev-03/Flowza">
 <img src="https://img.shields.io/badge/EXPLORE_REPOSITORY-181717?style=for-the-badge&logo=github&logoColor=white" />
 </a>
 
-An AI-powered Chrome browser companion that brings conversational AI, webpage understanding, document analysis, and browser automation into the browsing experience.
+An AI-powered Chrome browser companion that brings conversational AI, webpage understanding, document analysis, MCP tools, and browser automation into the browsing experience.
 
 **Engineering Highlights**
 - Chrome Extension Manifest V3 architecture.
 - AI-powered conversational interface.
 - Webpage and document analysis.
-- Structured tool execution.
-- MCP integration.
+- Structured tool execution and MCP integration.
 - Browser automation workflows.
 - Local browser memory and storage.
 - WebSocket-based communication.
@@ -128,13 +149,13 @@ An AI-powered Chrome browser companion that brings conversational AI, webpage un
 
 ---
 
-### 03. Multi-Memory Assistant — Intelligent Context Management
+### 04. Multi-Memory Assistant — Intelligent Context Management
 
 <a href="https://github.com/nithish-dev-03/multi-memory-assistant">
 <img src="https://img.shields.io/badge/EXPLORE_REPOSITORY-181717?style=for-the-badge&logo=github&logoColor=white" />
 </a>
 
-An AI conversational assistant exploring different memory architectures for maintaining context across conversations and sessions.
+An AI conversational assistant exploring session, sliding-window, semantic, and episodic memory architectures.
 
 **Engineering Highlights**
 - Session-based short-term memory.
@@ -150,46 +171,24 @@ An AI conversational assistant exploring different memory architectures for main
 
 ---
 
-### 04. PDF RAG — Document Intelligence
+### 05. PDF RAG — Document Intelligence
 
 <a href="https://github.com/nithish-dev-03/pdf-rag">
 <img src="https://img.shields.io/badge/EXPLORE_REPOSITORY-181717?style=for-the-badge&logo=github&logoColor=white" />
 </a>
 
-A Retrieval-Augmented Generation system that extracts information from PDF documents, stores contextual representations, and generates grounded answers using multiple retrieval strategies.
+A Retrieval-Augmented Generation system that extracts information from PDFs, generates contextual representations, and produces grounded answers using multiple retrieval strategies.
 
 **Engineering Highlights**
 - PDF document ingestion and extraction.
 - Text chunking and embedding generation.
 - PostgreSQL and pgvector integration.
 - Cosine-distance-based retrieval.
-- Naive RAG retrieval.
-- Hypothetical Document Embeddings (HyDE).
-- Knowledge graph extraction and retrieval.
-- Context-aware answer generation with page citations.
+- Naive RAG and Hypothetical Document Embeddings.
+- Knowledge graph extraction.
+- Context-aware answers with page citations.
 
 **Tech Stack:** Python, Google Gemini, PostgreSQL, pgvector, SQLAlchemy.
-
----
-
-### 05. Multilingual Voice Assistant
-
-<a href="https://github.com/nithish-dev-03/multilingual-voice-assistant">
-<img src="https://img.shields.io/badge/EXPLORE_REPOSITORY-181717?style=for-the-badge&logo=github&logoColor=white" />
-</a>
-
-A full-stack multilingual AI assistant supporting conversational interactions through text and voice, including speech transcription and synthesized audio responses.
-
-**Engineering Highlights**
-- Browser-based audio recording.
-- Audio file uploads and validation.
-- Speech-to-text transcription.
-- Multilingual conversational AI.
-- Text-to-speech generation.
-- Conversation history management.
-- FastAPI service architecture.
-
-**Tech Stack:** Python, FastAPI, Google Gemini, React, JavaScript, Material UI.
 
 ---
 
@@ -199,8 +198,8 @@ A full-stack multilingual AI assistant supporting conversational interactions th
 
 | Project | Description | Technologies |
 | :--- | :--- | :--- |
-| [pgvector-semantic-search](https://github.com/nithish-dev-03/pgvector-semantic-search) | Hands-on semantic search implementation using embeddings and cosine similarity. | Python, Gemini, pgvector |
-| [orvethiq](https://github.com/nithish-dev-03/orvethiq) | AI conversational application with a React frontend and backend integration planned. | React, TypeScript, Vite |
+| [pgvector-semantic-search](https://github.com/nithish-dev-03/pgvector-semantic-search) | Semantic search implementation using embeddings and cosine similarity. | Python, Gemini, pgvector |
+| [orvethiq](https://github.com/nithish-dev-03/orvethiq) | AI conversational application with React frontend and backend integration. | React, TypeScript, Vite |
 | [help-desk](https://github.com/nithish-dev-03/help-desk) | Support ticket management backend with authentication and role-based access. | Python, FastAPI, PostgreSQL, Redis |
 
 ### Web & Full-Stack Applications
@@ -215,7 +214,7 @@ A full-stack multilingual AI assistant supporting conversational interactions th
 
 | Project | Description | Technologies |
 | :--- | :--- | :--- |
-| [InsightWallet](https://github.com/nithish-dev-03/InsightWallet) | Personal finance application for transactions, budgeting, financial goals, and insights. | Flutter, Dart, Riverpod, Express, MongoDB |
+| [InsightWallet](https://github.com/nithish-dev-03/InsightWallet) | Personal finance application for transactions, budgeting, goals, and insights. | Flutter, Dart, Riverpod, Express, MongoDB |
 | [Aether Weather](https://github.com/nithish-dev-03/aether-weather-app) | AI-powered weather application with modular architecture and forecasting features. | Flutter, Dart, Riverpod, Gemini |
 
 ### Automation & Technical Learning
@@ -246,14 +245,15 @@ A full-stack multilingual AI assistant supporting conversational interactions th
 
 ## 🧠 Currently Exploring
 
-- Advanced LLM application development.
-- LangChain and LangGraph architectures.
+- Advanced full-stack and LLM application architecture.
+- LangChain and LangGraph workflows.
 - AI agent orchestration and tool execution.
 - Context engineering and multi-layer memory systems.
 - RAG evaluation and retrieval optimization.
 - Vector databases and PostgreSQL internals.
-- Time-series forecasting and applied ML.
-- Backend architecture, testing, and scalability.
+- Dockerized application deployment and observability.
+- Time-series forecasting and applied machine learning.
+- Backend testing, security, and scalability.
 
 ---
 
@@ -266,6 +266,7 @@ I'm interested in collaborating on practical AI applications, developer tools, f
 <a href="mailto:nithishnirmaldeveloper@gmail.com">
 <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
 </a>
+
 <a href="https://github.com/nithish-dev-03">
 <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
 </a>
